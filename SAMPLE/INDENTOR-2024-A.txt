@@ -1,0 +1,34 @@
+INDENTOR-2024-A reference deal
+==============================
+
+Closing date    : 2024-03-15
+Cut-off date    : 2024-03-01
+First pay date  : 2024-04-25
+Pay frequency   : Monthly (25th)
+Currency        : USD
+Initial pool    : 425,000,000.00
+Day count       : ACT/360 (floating tranches), 30/360 (fixed)
+Waterfall       : Sequential pay (SQ)
+
+Capital structure
+-----------------
+Class A1   Sr   FRN  SOFR + 95 bp     85,000,000   ACT/360
+Class A2   Sr   FRN  SOFR + 130 bp   170,000,000   ACT/360
+Class A3   Sr   FXD  5.250%           85,000,000   30/360
+Class M1   Mez  FXD  6.000%           34,000,000   30/360
+Class M2   Mez  FXD  7.500%           25,500,000   30/360
+Class B    Sub  FXD  10.000%          12,750,000   30/360
+Class IO   IO   FXD  0.500%          425,000,000   30/360 (notional)
+Class R    Res  N/A  residual           --          n/a
+
+Triggers
+--------
+OC threshold              : 1.05000   (pool/sr-notes must be >= 1.05)
+Delinquency 60+ threshold : 0.06000   (6.00%)
+Cumulative loss threshold : 0.04500   (4.50% of cut-off pool)
+
+Reserve account
+---------------
+Target : 1.00% of current pool balance
+Floor  : 0.50% of initial pool balance
+Initial deposit : 4,250,000.00 (1.00% of initial)
